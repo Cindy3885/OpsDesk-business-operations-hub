@@ -6,8 +6,8 @@ OpsDesk is a browser-based demonstration of a practical business operations hub.
 
 ## Live demonstration
 
-Add your GitHub Pages link here after publishing.
-
+https://cindy3885.github.io/OpsDesk-business-operations-hub/
+ 
 ## The business problem
 
 In many small businesses, work is scattered across WhatsApp messages, emails, spreadsheets, phone calls and verbal instructions. This makes it difficult to see:
