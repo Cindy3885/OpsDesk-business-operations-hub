@@ -128,7 +128,7 @@ This project provides practical evidence of the following capabilities:
 
 ### Technology & Digital Tools
 
-- HTML, CSS and JavaScript application development with AI assistance.
+- HTML, CSS and JavaScript application development.
 - Browser-based data handling and local storage.
 - JSON data export and import.
 - GitHub repository management.
