@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
-OpsDesk is a browser-based business operations and workflow management application designed to demonstrate how small businesses can organise everyday activities in one central workspace.
+OpsDesk is a browser-based business operations and workflow management application with lightweight CRM functionalities designed to demonstrate how small businesses can organise everyday activities in one central workspace.
 
 It provides a practical way to manage customer and supplier contacts, incoming enquiries, internal requests, tasks, approvals, follow-ups and operational activity.
 
