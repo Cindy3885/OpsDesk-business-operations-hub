@@ -1,4 +1,4 @@
-# OpsDesk — Business Operations & Workflow Management Hub
+# OpsDesk — Business Operations & Workflow Management Hub with CRM Functionality
 
 **Helping businesses find better ways to work.**
 
@@ -73,6 +73,5 @@ For a real deployment, the next stage would be a secure backend, authenticated u
 This project was designed around a business problem rather than around technology for its own sake. The focus is on clear ownership, visibility, follow-through and a practical workflow that a small business team can understand.
 
 **Concept, business workflow design and project direction:** Cindy Swigelaar  
-**Development:** HTML, CSS and JavaScript, with AI-assisted development and testing.
-
-© 2026 Cindy Swigelaar. All rights reserved.
+**Development:** HTML, CSS and JavaScript.
+© 2026 Cindy Swigelaar
