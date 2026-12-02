@@ -1,77 +1,205 @@
-# OpsDesk — Business Operations & Workflow Management Hub with CRM Functionality
+# OpsDesk — Business Operations & Workflow Management System
 
-**Helping businesses find better ways to work.**
+**Helping businesses organise, manage and monitor their daily operations.**
 
-OpsDesk is a browser-based demonstration of a practical business operations hub. It shows how a small service business can bring customer and supplier contacts, incoming requests, task ownership, approvals, follow-ups and operational visibility into one organised workspace.
+## 🔗 Live Demo
 
-## Live demonstration
+**[INSERT YOUR LIVE OPSDESK LINK HERE]**
 
-https://cindy3885.github.io/OpsDesk-business-operations-hub/
- 
-## The business problem
+---
 
-In many small businesses, work is scattered across WhatsApp messages, emails, spreadsheets, phone calls and verbal instructions. This makes it difficult to see:
-- Which customer enquiries still need attention.
-- Who is responsible for each action.
-- Which tasks are overdue or blocked.
-- Which decisions are waiting for approval.
-- Whether promised customer follow-ups have happened.
+## 1. Project Overview
 
-OpsDesk demonstrates a simple central workspace for tracking those activities.
+OpsDesk is a browser-based business operations and workflow management application designed to demonstrate how small businesses can organise everyday activities in one central workspace.
 
-## What the demonstration includes
+It provides a practical way to manage customer and supplier contacts, incoming enquiries, internal requests, tasks, approvals, follow-ups and operational activity.
 
-- **Dashboard:** open requests, active tasks, pending approvals, overdue follow-ups, recent activity and items needing attention.
-- **Contacts:** customer and supplier contact records.
-- **Enquiries & Requests:** capture requests, assign an owner, set priority, status and due date.
-- **Tasks & Workflows:** assign tasks and track progress.
-- **Approvals:** record pending, approved and rejected decisions.
-- **Follow-ups & Activity:** schedule follow-ups and maintain a simple activity history.
-- **Reports:** operational counts, completion overview and workload by owner.
-- **Data handling:** browser storage, JSON export and import, and resettable sample data.
+The project explores how disorganised business processes can be translated into structured digital workflows, improving visibility, accountability and day-to-day coordination.
 
-## Example workflow
+## 2. The Business Problem
 
-1. A customer enquiry is recorded.
-2. A team member is assigned responsibility.
-3. A task is created to investigate or respond.
-4. An approval is recorded if a quotation or purchase needs a decision.
-5. A customer follow-up is scheduled.
-6. The dashboard highlights overdue work and outstanding decisions.
+Many small businesses manage daily operations across multiple disconnected channels, including emails, WhatsApp messages, spreadsheets, paper records and verbal instructions.
 
-## Technology
+This can result in:
+
+- Customer enquiries being overlooked.
+- Tasks and responsibilities becoming unclear.
+- Delayed responses and missed follow-ups.
+- Approvals remaining outstanding.
+- Limited visibility of daily operational activities.
+- Difficulty identifying what needs attention.
+
+OpsDesk demonstrates a centralised approach to organising these activities and monitoring their progress.
+
+## 3. Key Functions & Features
+
+### Business Operations Dashboard
+
+- Overview of open requests and active tasks.
+- Pending approvals and overdue follow-ups.
+- Items requiring attention.
+- Upcoming work and recent activity.
+- Request pipeline visibility.
+- Navigation from dashboard summary cards to relevant sections.
+
+### Contact Management
+
+- Create and maintain customer and supplier records.
+- Store contact information.
+- Edit and manage existing records.
+
+### Enquiries & Request Management
+
+- Record incoming customer enquiries and internal requests.
+- Track request statuses.
+- Maintain an overview of outstanding requests.
+
+### Task & Workflow Management
+
+- Create and manage operational tasks.
+- Assign responsibilities.
+- Set task priorities and statuses.
+- Link tasks to related requests.
+- Monitor work in progress.
+
+### Approval Management
+
+- Record approval requirements.
+- Track pending and completed approvals.
+- Monitor outstanding decisions.
+
+### Follow-ups & Activity Tracking
+
+- Record follow-up actions.
+- Monitor due and overdue follow-ups.
+- Maintain an activity history.
+- Improve visibility of outstanding actions.
+
+### Operational Reporting
+
+- View operational activity and summary information.
+- Monitor requests, tasks, approvals and follow-ups.
+- Use recorded information to identify outstanding work.
+
+### Data Management
+
+- Browser-based data persistence using local storage.
+- JSON data export and import for backup and restoration.
+- Demo data reset functionality.
+
+## 4. Skills Demonstrated
+
+This project provides practical evidence of the following capabilities:
+
+### Business Operations & Administration
+
+- Understanding and organising daily business activities.
+- Managing operational requests and incoming enquiries.
+- Task coordination and responsibility tracking.
+- Monitoring outstanding work and approvals.
+- Operational record keeping.
+- Improving visibility of business activities.
+
+### Business Process Design & Improvement
+
+- Identifying opportunities to improve disorganised workflows.
+- Translating business requirements into structured processes.
+- Designing workflows around tasks, responsibilities, priorities and statuses.
+- Organising follow-up processes.
+- Developing practical approaches to operational accountability.
+
+### Digital Operations & Business Systems
+
+- Business workflow management.
+- Digital process organisation.
+- Basic contact and enquiry management.
+- Operational dashboard design.
+- Digital record management.
+- Business systems functionality and user workflow planning.
+
+### Digital Solution Design & Application Prototyping
+
+- Translating a business problem into an application concept.
+- Planning application sections and functionality.
+- Designing user interfaces and navigation.
+- Developing and refining a working browser-based prototype.
+- Testing application behaviour and functionality.
+- Identifying improvements through practical use.
+
+### Technology & Digital Tools
+
+- HTML, CSS and JavaScript application development with AI assistance.
+- Browser-based data handling and local storage.
+- JSON data export and import.
+- GitHub repository management.
+- GitHub Pages deployment.
+- Responsive web application design.
+- AI-assisted problem-solving and development.
+
+## 5. Practical Business Application
+
+A business could use a system with these capabilities to support:
+
+- Customer enquiry administration.
+- Internal request coordination.
+- Task allocation and monitoring.
+- Supplier follow-up administration.
+- Approval tracking.
+- Daily operational coordination.
+- Management visibility of outstanding work.
+
+For example, when a customer enquiry is received, it can be recorded, assigned for attention, monitored through its status and followed up. Management can then review outstanding requests and activities through the dashboard.
+
+OpsDesk demonstrates the underlying process and system concept. It is not presented as a ready-to-deploy commercial business platform.
+
+## 6. Project Development & Testing
+
+The project was developed around a practical business operations scenario.
+
+Development involved:
+
+- Defining the business problem and intended solution.
+- Identifying the required operational functions.
+- Planning the application structure and user experience.
+- Building and refining application functionality with AI assistance.
+- Publishing the application through GitHub Pages.
+- Creating and updating demonstration records.
+- Testing record management, workflow updates, dashboard information and data backup functionality.
+
+Practical testing included creating and editing contacts, recording enquiries, creating tasks and approvals, managing follow-ups, checking reporting updates, refreshing the application to verify saved data, and testing JSON export and import.
+
+## 7. Tools & Technologies
 
 - HTML
 - CSS
-- Vanilla JavaScript
-- Browser `localStorage` for persistence
+- JavaScript
+- Browser Local Storage
+- JSON
+- GitHub
+- GitHub Pages
+- AI-assisted development
+- Acode
 
-The application is intentionally lightweight and can be hosted as a static GitHub Pages site.
+## 8. Technical Scope & Limitations
 
-## Important limitations
+OpsDesk is a front-end demonstration prototype.
 
-This is a portfolio demonstration, not a production multi-user business platform:
-- Data is stored in the current browser on the current device.
-- It does not synchronise between users or devices.
-- There is no server, login, role-based security, email/SMS sending or cloud database.
-- The sample records are fictional.
-- Reports are operational summaries, not accounting or financial statements.
+Current limitations:
 
-For a real deployment, the next stage would be a secure backend, authenticated users, permissions, shared database, audit controls and tested backup procedures.
+- Data is stored locally in the browser.
+- Records are not synchronised between different users or devices.
+- There is no central database or backend server.
+- There is no user authentication or role-based access control.
+- External email, WhatsApp and third-party integrations are not currently connected.
+- Automated notifications are not currently implemented.
 
-## How to try it
+The application is intended to demonstrate business process organisation, digital workflow design and application prototyping rather than provide a complete multi-user commercial platform.
 
-1. Open the live demo.
-2. Explore the dashboard and sample records.
-3. Add a contact, request, task, approval or follow-up.
-4. Change a task or request status and return to the dashboard to see the operational overview update.
-5. Refresh the browser; records remain in that browser.
-6. Use Reports to export a JSON backup before resetting the sample workspace.
+## 9. Project Credits
 
-## Project approach
+**Business concept, project direction, requirements, workflow decisions, practical testing and portfolio development:** Cindy Swigelaar.
 
-This project was designed around a business problem rather than around technology for its own sake. The focus is on clear ownership, visibility, follow-through and a practical workflow that a small business team can understand.
+---
 
-**Concept, business workflow design and project direction:** Cindy Swigelaar  
-**Development:** HTML, CSS and JavaScript.
-© 2026 Cindy Swigelaar
+© 2026 Cindy Swigelaar. All rights reserved.
+
