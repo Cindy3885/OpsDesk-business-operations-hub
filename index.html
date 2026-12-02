@@ -86,7 +86,7 @@ let openTasks=data.tasks.filter(x=>!['Completed','Done'].includes(x.status)).len
 let needs=[...data.tasks.filter(x=>x.due<today()&&!['Completed','Done'].includes(x.status)).map(x=>({title:x.title,meta:`Task · ${x.owner}`,status:'Overdue'})),...data.approvals.filter(x=>x.status==='Pending').map(x=>({title:x.title,meta:`Approval · ${x.requestedBy}`,status:'Pending'})),...data.followups.filter(x=>x.due<=today()&&x.status!=='Completed').map(x=>({title:x.title,meta:`Follow-up · ${x.owner}`,status:x.due<today()?'Overdue':'Due today'}))].slice(0,6);
 let recent=data.activity.slice(0,5);
 let counts=['New','In progress','Waiting','Resolved'].map(s=>({s,n:data.requests.filter(x=>x.status===s).length}));
-return `${head('OVERVIEW','Good ${greeting()}, team.','Here is what needs attention across your business today.',btn('＋ Add task',"openForm('task')",true))}
+return `${head('OVERVIEW','Welcome to OpsDesk!','Here is what needs attention across your business today.',btn('＋ Add task',"openForm('task')",true))}
 <div class="stats">
 <div class="stat"><div class="stat-top">Open requests <span class="stat-icon">↗</span></div><strong>${openReq}</strong><small>Enquiries and internal requests</small></div>
 <div class="stat"><div class="stat-top">Active tasks <span class="stat-icon">☷</span></div><strong>${openTasks}</strong><small>Work still to be completed</small></div>
